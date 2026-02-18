@@ -1,0 +1,44 @@
+/*Extra large devices (large desktops, 1200px and up)*/
+@media (min-width: 1480px) { 
+	.container{
+		max-width: 1400px;
+	}
+}
+@media (min-width: 1200px) { 
+	
+}
+
+@media (max-width: 1199px) { 
+	
+}
+
+@media (max-width: 991px) {
+	#menu{
+		display: none;
+	}
+
+	.hamburger-menu {
+		display: block;
+	}
+	.ofcavas-menu {
+		display: block;
+	}
+	
+}
+
+/*Medium devices (tablets, 767px and down)*/
+@media (max-width: 767px) {
+	
+}
+
+/*Small devices (landscape phones, 575px and down)*/
+@media (max-width: 575px) {
+	.logo img {
+		max-width: 95px;
+	}
+	.header_icon_box{
+		gap: 15px;
+	}
+}
+
+
